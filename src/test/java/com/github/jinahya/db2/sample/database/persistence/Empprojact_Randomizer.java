@@ -38,6 +38,9 @@ class Empprojact_Randomizer
     Empprojact_Randomizer() {
         super(Empprojact.class, List.of(
                 "projAct",
+                "employee",
+                "project",
+                "act",
                 Empprojact.ATTRIBUTE_NAME_EMPNO,
                 Empprojact.ATTRIBUTE_NAME_PROJNO,
                 Empprojact.ATTRIBUTE_NAME_ACTNO,
