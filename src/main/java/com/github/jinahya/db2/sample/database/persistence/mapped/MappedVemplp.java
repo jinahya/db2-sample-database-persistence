@@ -119,9 +119,9 @@ public abstract class MappedVemplp {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "employeenumber=" + employeenumber +
-               ",phonenumber=" + phonenumber +
-               '}';
+                "employeenumber=" + employeenumber +
+                ",phonenumber=" + phonenumber +
+                '}';
     }
 
     /**
@@ -144,7 +144,7 @@ public abstract class MappedVemplp {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPLOYEENUMBER}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

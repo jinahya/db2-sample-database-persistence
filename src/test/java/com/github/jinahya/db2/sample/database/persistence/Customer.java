@@ -81,10 +81,10 @@ public class Customer
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Purchaseorder.ATTRIBUTE_NAME_CUSTOMER,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Purchaseorder> purchaseorders;
 }

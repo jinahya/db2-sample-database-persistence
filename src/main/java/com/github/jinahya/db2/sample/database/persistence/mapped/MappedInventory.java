@@ -122,10 +122,10 @@ public abstract class MappedInventory {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "pid=" + pid +
-               ",quantity=" + quantity +
-               ",location=" + location +
-               '}';
+                "pid=" + pid +
+                ",quantity=" + quantity +
+                ",location=" + location +
+                '}';
     }
 
     /**
@@ -148,7 +148,7 @@ public abstract class MappedInventory {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

@@ -80,8 +80,8 @@ public class Vprojact
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               '}';
+                "id=" + id +
+                '}';
     }
 
     /**
@@ -104,7 +104,7 @@ public class Vprojact
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

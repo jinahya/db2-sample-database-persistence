@@ -55,22 +55,22 @@ class NoKey_PersistenceIT {
                 arguments(ClSched.class, ClSched.TABLE_NAME, ClSched.SELECT_LIST, ClSched::new),
                 arguments(Empmdc.class, Empmdc.TABLE_NAME, Empmdc.SELECT_LIST, Empmdc::new),
                 arguments(Empprojact.class, Empprojact.TABLE_NAME, Empprojact.SELECT_LIST,
-                          Empprojact::new),
+                        Empprojact::new),
                 arguments(InTray.class, InTray.TABLE_NAME, InTray.SELECT_LIST, InTray::new),
                 arguments(MlblogsAnswer.class, MlblogsAnswer.TABLE_NAME, MlblogsAnswer.SELECT_LIST,
-                          MlblogsAnswer::new),
+                        MlblogsAnswer::new),
                 arguments(MlblogsQuestion.class, MlblogsQuestion.TABLE_NAME,
-                          MlblogsQuestion.SELECT_LIST, MlblogsQuestion::new),
+                        MlblogsQuestion.SELECT_LIST, MlblogsQuestion::new),
                 arguments(Org.class, Org.TABLE_NAME, Org.SELECT_LIST, Org::new),
                 arguments(Patient.class, Patient.TABLE_NAME, Patient.SELECT_LIST, Patient::new),
                 arguments(Sale.class, Sale.TABLE_NAME, Sale.SELECT_LIST, Sale::new),
                 arguments(Staff.class, Staff.TABLE_NAME, Staff.SELECT_LIST, Staff::new),
                 arguments(Staffg.class, Staffg.TABLE_NAME, Staffg.SELECT_LIST, Staffg::new),
                 arguments(Vempprojact.class, Vempprojact.TABLE_NAME, Vempprojact.SELECT_LIST,
-                          Vempprojact::new),
+                        Vempprojact::new),
                 arguments(Vforpla.class, Vforpla.TABLE_NAME, Vforpla.SELECT_LIST, Vforpla::new),
                 arguments(Vstafac2.class, Vstafac2.TABLE_NAME, Vstafac2.SELECT_LIST,
-                          Vstafac2::new)
+                        Vstafac2::new)
         );
     }
 

@@ -63,7 +63,7 @@ class Catalog_PersistenceIT
             return;
         }
         final var name = name(Catalog.TABLE_NAME, entityInstance.getName(),
-                              Catalog.COLUMN_NAME_CATLOG);
+                Catalog.COLUMN_NAME_CATLOG);
         final var path = save(parse(text), name + ".xml");
         log.debug("catlog saved to {}", path.toAbsolutePath());
     }

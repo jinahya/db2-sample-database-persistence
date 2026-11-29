@@ -241,14 +241,14 @@ public abstract class MappedVphone {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "lastname=" + lastname +
-               ",firstname=" + firstname +
-               ",middleinitial=" + middleinitial +
-               ",phonenumber=" + phonenumber +
-               ",employeenumber=" + employeenumber +
-               ",deptnumber=" + deptnumber +
-               ",deptname=" + deptname +
-               '}';
+                "lastname=" + lastname +
+                ",firstname=" + firstname +
+                ",middleinitial=" + middleinitial +
+                ",phonenumber=" + phonenumber +
+                ",employeenumber=" + employeenumber +
+                ",deptnumber=" + deptnumber +
+                ",deptname=" + deptname +
+                '}';
     }
 
     /**
@@ -271,7 +271,7 @@ public abstract class MappedVphone {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPLOYEENUMBER}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

@@ -98,9 +98,9 @@ public abstract class MappedCatalog {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "name=" + name +
-               ",catlog=" + (catlog == null ? null : catlog.length() + " char(s)") +
-               '}';
+                "name=" + name +
+                ",catlog=" + (catlog == null ? null : catlog.length() + " char(s)") +
+                '}';
     }
 
     /**
@@ -123,7 +123,7 @@ public abstract class MappedCatalog {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_NAME}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -195,6 +195,6 @@ public abstract class MappedCatalog {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private String catlog;
 }

@@ -99,13 +99,13 @@ public class ProjactId {
      *                 attribute; {@code null} for none.
      * @param acstdate a value for the {@value #ATTRIBUTE_NAME_ACSTDATE} attribute.
      * @return a new instance with the project number of {@code project}, the activity number of
-     *         {@code act} and {@code acstdate}.
+     * {@code act} and {@code acstdate}.
      */
     public static ProjactId from(final MappedProject project, final MappedAct act,
                                  final LocalDate acstdate) {
         return of(Optional.ofNullable(project).map(MappedProject::getProjno).orElse(null),
-                  Optional.ofNullable(act).map(MappedAct::getActno).orElse(null),
-                  acstdate);
+                Optional.ofNullable(act).map(MappedAct::getActno).orElse(null),
+                acstdate);
     }
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
@@ -122,10 +122,10 @@ public class ProjactId {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",actno=" + actno +
-               ",acstdate=" + acstdate +
-               '}';
+                "projno=" + projno +
+                ",actno=" + actno +
+                ",acstdate=" + acstdate +
+                '}';
     }
 
     /**
@@ -134,7 +134,7 @@ public class ProjactId {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_PROJNO} and
-     *         {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_ACSTDATE}.
+     * {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_ACSTDATE}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -142,8 +142,8 @@ public class ProjactId {
             return false;
         }
         return Objects.equals(getProjno(), that.getProjno())
-               && Objects.equals(getActno(), that.getActno())
-               && Objects.equals(getAcstdate(), that.getAcstdate());
+                && Objects.equals(getActno(), that.getActno())
+                && Objects.equals(getAcstdate(), that.getAcstdate());
     }
 
     /**
@@ -151,8 +151,8 @@ public class ProjactId {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PROJNO} and
-     *         {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_ACSTDATE}, consistent with
-     *         {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_ACSTDATE}, consistent with
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

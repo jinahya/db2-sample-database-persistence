@@ -96,8 +96,8 @@ public class Productsupplier
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               '}';
+                "id=" + id +
+                '}';
     }
 
     /**
@@ -120,7 +120,7 @@ public class Productsupplier
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -162,9 +162,9 @@ public class Productsupplier
      *
      * @param product new value for the product.
      * @implNote The association maps the product id of the identifier
-     *         ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
-     *         this instance is persisted; this sets it as well, so that the identifier is complete
-     *         before then.
+     * ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
+     * this instance is persisted; this sets it as well, so that the identifier is complete
+     * before then.
      */
     public void setProduct(final Product product) {
         this.product = product;
@@ -189,9 +189,9 @@ public class Productsupplier
      *
      * @param supplier new value for the supplier.
      * @implNote The association maps the supplier id of the identifier
-     *         ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
-     *         this instance is persisted; this sets it as well, so that the identifier is complete
-     *         before then.
+     * ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
+     * this instance is persisted; this sets it as well, so that the identifier is complete
+     * before then.
      */
     public void setSupplier(final Supplier supplier) {
         this.supplier = supplier;
@@ -215,10 +215,10 @@ public class Productsupplier
     @MapsId(ProductsupplierId.ATTRIBUTE_NAME_PID)
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Productsupplier.COLUMN_NAME_PID,
-                referencedColumnName = Product.COLUMN_NAME_PID,
-                nullable = false,
-                insertable = true,
-                updatable = false
+            referencedColumnName = Product.COLUMN_NAME_PID,
+            nullable = false,
+            insertable = true,
+            updatable = false
     )
     private Product product;
 
@@ -231,10 +231,10 @@ public class Productsupplier
     @MapsId(ProductsupplierId.ATTRIBUTE_NAME_SID)
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Productsupplier.COLUMN_NAME_SID,
-                referencedColumnName = Supplier.COLUMN_NAME_SID,
-                nullable = false,
-                insertable = true,
-                updatable = false
+            referencedColumnName = Supplier.COLUMN_NAME_SID,
+            nullable = false,
+            insertable = true,
+            updatable = false
     )
     private Supplier supplier;
 }

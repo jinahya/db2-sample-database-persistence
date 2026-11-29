@@ -87,8 +87,8 @@ public class EmpPhoto
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               '}';
+                "id=" + id +
+                '}';
     }
 
     /**
@@ -111,7 +111,7 @@ public class EmpPhoto
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -159,9 +159,9 @@ public class EmpPhoto
      *
      * @param employee new value for the employee.
      * @implNote The association maps the employee number of the identifier
-     *         ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
-     *         this instance is persisted; this sets it as well, so that the identifier is complete
-     *         before then.
+     * ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
+     * this instance is persisted; this sets it as well, so that the identifier is complete
+     * before then.
      */
     public void setEmployee(final Employee employee) {
         this.employee = employee;
@@ -183,10 +183,10 @@ public class EmpPhoto
     @MapsId(EmpPhotoId.ATTRIBUTE_NAME_EMPNO)
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = EmpPhoto.COLUMN_NAME_EMPNO,
-                referencedColumnName = Employee.COLUMN_NAME_EMPNO,
-                nullable = false,
-                insertable = true,
-                updatable = false
+            referencedColumnName = Employee.COLUMN_NAME_EMPNO,
+            nullable = false,
+            insertable = true,
+            updatable = false
     )
     private Employee employee;
 }

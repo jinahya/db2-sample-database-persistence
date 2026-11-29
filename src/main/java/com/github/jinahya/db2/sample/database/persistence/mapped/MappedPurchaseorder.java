@@ -177,13 +177,13 @@ public abstract class MappedPurchaseorder {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "poid=" + poid +
-               ",status=" + status +
-               ",custid=" + custid +
-               ",orderdate=" + orderdate +
-               ",porder=" + porder +
-               ",comments=" + comments +
-               '}';
+                "poid=" + poid +
+                ",status=" + status +
+                ",custid=" + custid +
+                ",orderdate=" + orderdate +
+                ",porder=" + porder +
+                ",comments=" + comments +
+                '}';
     }
 
     /**
@@ -206,7 +206,7 @@ public abstract class MappedPurchaseorder {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_POID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -264,8 +264,8 @@ public abstract class MappedPurchaseorder {
      *
      * @param custid new value for {@value #ATTRIBUTE_NAME_CUSTID} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setCustid(@Nullable final Long custid) {
         this.custid = custid;
@@ -391,7 +391,7 @@ public abstract class MappedPurchaseorder {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private PurchaseOrder porder;
 
     // ---------------------------------------------------------------------------------------------

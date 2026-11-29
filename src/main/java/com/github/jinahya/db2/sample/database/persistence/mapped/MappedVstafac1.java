@@ -307,15 +307,15 @@ public abstract class MappedVstafac1 {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "actdesc=" + actdesc +
-               ",empno=" + empno +
-               ",firstnme=" + firstnme +
-               ",midinit=" + midinit +
-               ",lastname=" + lastname +
-               ",emptime=" + emptime +
-               ",endate=" + endate +
-               ",type=" + type +
-               '}';
+                "actdesc=" + actdesc +
+                ",empno=" + empno +
+                ",firstnme=" + firstnme +
+                ",midinit=" + midinit +
+                ",lastname=" + lastname +
+                ",emptime=" + emptime +
+                ",endate=" + endate +
+                ",type=" + type +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------- actdesc

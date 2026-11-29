@@ -229,12 +229,12 @@ public abstract class MappedVforpla {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_PROJNO + ", "
-            + COLUMN_NAME_PROJNAME + ", "
-            + COLUMN_NAME_RESPEMP + ", "
-            + COLUMN_NAME_PROJDEP + ", "
-            + COLUMN_NAME_FRSTINIT + ", "
-            + COLUMN_NAME_MIDINIT + ", "
-            + COLUMN_NAME_LASTNAME;
+                    + COLUMN_NAME_PROJNAME + ", "
+                    + COLUMN_NAME_RESPEMP + ", "
+                    + COLUMN_NAME_PROJDEP + ", "
+                    + COLUMN_NAME_FRSTINIT + ", "
+                    + COLUMN_NAME_MIDINIT + ", "
+                    + COLUMN_NAME_LASTNAME;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -279,14 +279,14 @@ public abstract class MappedVforpla {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",projname=" + projname +
-               ",respemp=" + respemp +
-               ",projdep=" + projdep +
-               ",frstinit=" + frstinit +
-               ",midinit=" + midinit +
-               ",lastname=" + lastname +
-               '}';
+                "projno=" + projno +
+                ",projname=" + projname +
+                ",respemp=" + respemp +
+                ",projdep=" + projdep +
+                ",frstinit=" + frstinit +
+                ",midinit=" + midinit +
+                ",lastname=" + lastname +
+                '}';
     }
 
     // -------------------------------------------------------------------------------------- projno

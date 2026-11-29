@@ -101,9 +101,9 @@ public abstract class MappedSupplier {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "sid=" + sid +
-               ",addr=" + addr +
-               '}';
+                "sid=" + sid +
+                ",addr=" + addr +
+                '}';
     }
 
     /**
@@ -126,7 +126,7 @@ public abstract class MappedSupplier {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_SID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -198,6 +198,6 @@ public abstract class MappedSupplier {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private Supplierinfo addr;
 }

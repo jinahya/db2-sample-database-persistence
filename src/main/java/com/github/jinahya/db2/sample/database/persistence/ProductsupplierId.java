@@ -86,7 +86,7 @@ public class ProductsupplierId {
      * @param supplier the supplier whose supplier id is the {@value #ATTRIBUTE_NAME_SID} attribute;
      *                 {@code null} for none.
      * @return a new instance with the product id of {@code product} and the supplier id of
-     *         {@code supplier}.
+     * {@code supplier}.
      */
     public static ProductsupplierId from(final MappedProduct product,
                                          final MappedSupplier supplier) {
@@ -110,9 +110,9 @@ public class ProductsupplierId {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "pid=" + pid +
-               ",sid=" + sid +
-               '}';
+                "pid=" + pid +
+                ",sid=" + sid +
+                '}';
     }
 
     /**
@@ -121,7 +121,7 @@ public class ProductsupplierId {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_PID} and
-     *         {@value #ATTRIBUTE_NAME_SID}.
+     * {@value #ATTRIBUTE_NAME_SID}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -129,7 +129,7 @@ public class ProductsupplierId {
             return false;
         }
         return Objects.equals(getPid(), that.getPid())
-               && Objects.equals(getSid(), that.getSid());
+                && Objects.equals(getSid(), that.getSid());
     }
 
     /**
@@ -137,7 +137,7 @@ public class ProductsupplierId {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PID} and
-     *         {@value #ATTRIBUTE_NAME_SID}, consistent with {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_SID}, consistent with {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -181,7 +181,7 @@ public class ProductsupplierId {
      * specified product, and returns this instance.
      *
      * @param product the product whose product id is the {@value #ATTRIBUTE_NAME_PID} attribute;
-     *        {@code null} for none.
+     *                {@code null} for none.
      * @return this instance.
      */
     ProductsupplierId withProduct(@Nullable final MappedProduct product) {
@@ -229,7 +229,7 @@ public class ProductsupplierId {
      * specified supplier, and returns this instance.
      *
      * @param supplier the supplier whose supplier id is the {@value #ATTRIBUTE_NAME_SID} attribute;
-     *        {@code null} for none.
+     *                 {@code null} for none.
      * @return this instance.
      */
     ProductsupplierId withSupplier(@Nullable final MappedSupplier supplier) {

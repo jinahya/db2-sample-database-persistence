@@ -63,7 +63,7 @@ class Product_PersistenceIT
      */
     private void description(final EntityManager entityManager, final Product entityInstance) {
         final var name = name(Product.TABLE_NAME, entityInstance.getPid(),
-                              Product.COLUMN_NAME_DESCRIPTION);
+                Product.COLUMN_NAME_DESCRIPTION);
         final var schema = XmlSchemaUtils.product();
         {
             final var serialized = serialized(

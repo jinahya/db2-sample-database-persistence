@@ -29,7 +29,7 @@ import org.junit.jupiter.api.Disabled;
 @Slf4j
 @Disabled(
         "not an entity: the table has no key; MlblogsQuestion is built from the rows of a native " +
-        "query")
+                "query")
 class MlblogsQuestion_PersistenceTest
         extends _Entity_PersistenceTest<MlblogsQuestion, String> {
 

@@ -351,17 +351,17 @@ public abstract class MappedVpstrde1 {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "proj1name=" + proj1name +
-               ",resp1no=" + resp1no +
-               ",resp1fn=" + resp1fn +
-               ",resp1mi=" + resp1mi +
-               ",resp1ln=" + resp1ln +
-               ",proj2name=" + proj2name +
-               ",resp2no=" + resp2no +
-               ",resp2fn=" + resp2fn +
-               ",resp2mi=" + resp2mi +
-               ",resp2ln=" + resp2ln +
-               '}';
+                "proj1name=" + proj1name +
+                ",resp1no=" + resp1no +
+                ",resp1fn=" + resp1fn +
+                ",resp1mi=" + resp1mi +
+                ",resp1ln=" + resp1ln +
+                ",proj2name=" + proj2name +
+                ",resp2no=" + resp2no +
+                ",resp2fn=" + resp2fn +
+                ",resp2mi=" + resp2mi +
+                ",resp2ln=" + resp2ln +
+                '}';
     }
 
     // ----------------------------------------------------------------------------------- proj1name

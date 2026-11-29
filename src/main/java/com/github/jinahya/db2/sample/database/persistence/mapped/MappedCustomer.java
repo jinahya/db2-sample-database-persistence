@@ -104,10 +104,10 @@ public abstract class MappedCustomer {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "cid=" + cid +
-               ",info=" + info +
-               ",history=" + (history == null ? null : history.length() + " char(s)") +
-               '}';
+                "cid=" + cid +
+                ",info=" + info +
+                ",history=" + (history == null ? null : history.length() + " char(s)") +
+                '}';
     }
 
     /**
@@ -130,7 +130,7 @@ public abstract class MappedCustomer {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_CID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -223,7 +223,7 @@ public abstract class MappedCustomer {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private Customerinfo info;
 
     // ---------------------------------------------------------------------------------------------
@@ -233,6 +233,6 @@ public abstract class MappedCustomer {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private String history;
 }

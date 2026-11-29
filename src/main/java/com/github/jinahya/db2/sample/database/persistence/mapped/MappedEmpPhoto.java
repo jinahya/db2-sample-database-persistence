@@ -121,8 +121,8 @@ public abstract class MappedEmpPhoto {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "picture=" + (picture == null ? null : picture.length + " byte(s)") +
-               '}';
+                "picture=" + (picture == null ? null : picture.length + " byte(s)") +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------- picture

@@ -148,7 +148,7 @@ public abstract class MappedStaff {
      * The minimum value of the {@value #ATTRIBUTE_NAME_YEARS} attribute. The value is {@value}.
      *
      * @implNote "Years of service", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final int ATTRIBUTE_MIN_YEARS = 0;
 
@@ -192,7 +192,7 @@ public abstract class MappedStaff {
      * The minimum value of the {@value #ATTRIBUTE_NAME_SALARY} attribute. The value is {@value}.
      *
      * @implNote "Current salary", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_SALARY = "0";
 
@@ -236,7 +236,7 @@ public abstract class MappedStaff {
      * The minimum value of the {@value #ATTRIBUTE_NAME_COMM} attribute. The value is {@value}.
      *
      * @implNote "Commission", as the documentation of the {@code SAMPLE} database describes
-     *         the column; the database does not enforce it.
+     * the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_COMM = "0";
 
@@ -248,12 +248,12 @@ public abstract class MappedStaff {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_ID + ", "
-            + COLUMN_NAME_NAME + ", "
-            + COLUMN_NAME_DEPT + ", "
-            + COLUMN_NAME_JOB + ", "
-            + COLUMN_NAME_YEARS + ", "
-            + COLUMN_NAME_SALARY + ", "
-            + COLUMN_NAME_COMM;
+                    + COLUMN_NAME_NAME + ", "
+                    + COLUMN_NAME_DEPT + ", "
+                    + COLUMN_NAME_JOB + ", "
+                    + COLUMN_NAME_YEARS + ", "
+                    + COLUMN_NAME_SALARY + ", "
+                    + COLUMN_NAME_COMM;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -298,14 +298,14 @@ public abstract class MappedStaff {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               ",name=" + name +
-               ",dept=" + dept +
-               ",job=" + job +
-               ",years=" + years +
-               ",salary=" + salary +
-               ",comm=" + comm +
-               '}';
+                "id=" + id +
+                ",name=" + name +
+                ",dept=" + dept +
+                ",job=" + job +
+                ",years=" + years +
+                ",salary=" + salary +
+                ",comm=" + comm +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------------ id

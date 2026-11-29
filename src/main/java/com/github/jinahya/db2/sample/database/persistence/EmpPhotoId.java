@@ -82,11 +82,11 @@ public class EmpPhotoId {
      *                    attribute; {@code null} for none.
      * @param photoFormat a value for the {@value #ATTRIBUTE_NAME_PHOTO_FORMAT} attribute.
      * @return a new instance with the employee number of {@code employee} and
-     *         {@code photoFormat}.
+     * {@code photoFormat}.
      */
     public static EmpPhotoId from(final MappedEmployee employee, final String photoFormat) {
         return of(Optional.ofNullable(employee).map(MappedEmployee::getEmpno).orElse(null),
-                  photoFormat);
+                photoFormat);
     }
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
@@ -103,9 +103,9 @@ public class EmpPhotoId {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",photoFormat=" + photoFormat +
-               '}';
+                "empno=" + empno +
+                ",photoFormat=" + photoFormat +
+                '}';
     }
 
     /**
@@ -114,7 +114,7 @@ public class EmpPhotoId {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_EMPNO} and
-     *         {@value #ATTRIBUTE_NAME_PHOTO_FORMAT}.
+     * {@value #ATTRIBUTE_NAME_PHOTO_FORMAT}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -122,7 +122,7 @@ public class EmpPhotoId {
             return false;
         }
         return Objects.equals(getEmpno(), that.getEmpno())
-               && Objects.equals(getPhotoFormat(), that.getPhotoFormat());
+                && Objects.equals(getPhotoFormat(), that.getPhotoFormat());
     }
 
     /**
@@ -130,7 +130,7 @@ public class EmpPhotoId {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPNO} and
-     *         {@value #ATTRIBUTE_NAME_PHOTO_FORMAT}, consistent with {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_PHOTO_FORMAT}, consistent with {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

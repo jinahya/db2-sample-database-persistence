@@ -257,15 +257,15 @@ public abstract class MappedVproj {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",projname=" + projname +
-               ",deptno=" + deptno +
-               ",respemp=" + respemp +
-               ",prstaff=" + prstaff +
-               ",prstdate=" + prstdate +
-               ",prendate=" + prendate +
-               ",majproj=" + majproj +
-               '}';
+                "projno=" + projno +
+                ",projname=" + projname +
+                ",deptno=" + deptno +
+                ",respemp=" + respemp +
+                ",prstaff=" + prstaff +
+                ",prstdate=" + prstdate +
+                ",prendate=" + prendate +
+                ",majproj=" + majproj +
+                '}';
     }
 
     /**
@@ -288,7 +288,7 @@ public abstract class MappedVproj {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PROJNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

@@ -55,7 +55,7 @@ class MlblogsAnswer_PersistenceIT
     // ---------------------------------------------------------------------------------------------
     @Disabled(
             "not an entity: the table has no key, and MlblogsAnswer is persisted by no entity " +
-            "manager")
+                    "manager")
     @Override
     @Test
     protected void persistRandomizedEntityInstance__() {

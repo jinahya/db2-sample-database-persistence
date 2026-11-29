@@ -197,7 +197,7 @@ public abstract class MappedProject {
      * The minimum value of the {@value #ATTRIBUTE_NAME_PRSTAFF} attribute. The value is {@value}.
      *
      * @implNote "Estimated mean staffing", as the documentation of the {@code SAMPLE}
-     *         database describes the column; the database does not enforce it.
+     * database describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_PRSTAFF = "0";
 
@@ -267,15 +267,15 @@ public abstract class MappedProject {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",projname=" + projname +
-               ",deptno=" + deptno +
-               ",respemp=" + respemp +
-               ",prstaff=" + prstaff +
-               ",prstdate=" + prstdate +
-               ",prendate=" + prendate +
-               ",majproj=" + majproj +
-               '}';
+                "projno=" + projno +
+                ",projname=" + projname +
+                ",deptno=" + deptno +
+                ",respemp=" + respemp +
+                ",prstaff=" + prstaff +
+                ",prstdate=" + prstdate +
+                ",prendate=" + prendate +
+                ",majproj=" + majproj +
+                '}';
     }
 
     /**
@@ -298,7 +298,7 @@ public abstract class MappedProject {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PROJNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -366,8 +366,8 @@ public abstract class MappedProject {
      *
      * @param deptno new value for {@value #ATTRIBUTE_NAME_DEPTNO} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setDeptno(@Nullable final String deptno) {
         this.deptno = deptno;
@@ -384,8 +384,8 @@ public abstract class MappedProject {
      *
      * @param respemp new value for {@value #ATTRIBUTE_NAME_RESPEMP} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setRespemp(@Nullable final String respemp) {
         this.respemp = respemp;
@@ -477,8 +477,8 @@ public abstract class MappedProject {
      *
      * @param majproj new value for {@value #ATTRIBUTE_NAME_MAJPROJ} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setMajproj(@Nullable final String majproj) {
         this.majproj = majproj;

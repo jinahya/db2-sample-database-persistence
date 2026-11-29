@@ -67,7 +67,7 @@ public class Inventory
      *
      * @param product new value for the product.
      * @implNote The association is read-only over the column of the identifier, which the
-     *         {@value #ATTRIBUTE_NAME_PID} attribute writes; this keeps the two in step.
+     * {@value #ATTRIBUTE_NAME_PID} attribute writes; this keeps the two in step.
      */
     public void setProduct(final Product product) {
         this.product = product;
@@ -81,10 +81,10 @@ public class Inventory
     @NotNull
     @OneToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Inventory.COLUMN_NAME_PID,
-                referencedColumnName = Product.COLUMN_NAME_PID,
-                nullable = false,
-                insertable = false,
-                updatable = false
+            referencedColumnName = Product.COLUMN_NAME_PID,
+            nullable = false,
+            insertable = false,
+            updatable = false
     )
     private Product product;
 

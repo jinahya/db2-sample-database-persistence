@@ -165,11 +165,11 @@ public abstract class MappedVdept {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "deptno=" + deptno +
-               ",deptname=" + deptname +
-               ",mgrno=" + mgrno +
-               ",admrdept=" + admrdept +
-               '}';
+                "deptno=" + deptno +
+                ",deptname=" + deptname +
+                ",mgrno=" + mgrno +
+                ",admrdept=" + admrdept +
+                '}';
     }
 
     /**
@@ -192,7 +192,7 @@ public abstract class MappedVdept {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_DEPTNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

@@ -114,7 +114,7 @@ public abstract class MappedMlblogsAnswer {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_ANSWER + ", "
-            + COLUMN_NAME_EMBEDDING;
+                    + COLUMN_NAME_EMBEDDING;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -144,8 +144,8 @@ public abstract class MappedMlblogsAnswer {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "answer=" + answer +
-               '}';
+                "answer=" + answer +
+                '}';
     }
 
     // -------------------------------------------------------------------------------------- answer
@@ -176,10 +176,10 @@ public abstract class MappedMlblogsAnswer {
      * Returns a copy of current value of {@value #ATTRIBUTE_NAME_EMBEDDING} attribute.
      *
      * @return a copy of current value of {@value #ATTRIBUTE_NAME_EMBEDDING} attribute; {@code null}
-     *         when it is {@code null}.
+     * when it is {@code null}.
      * @implNote A copy is returned, and a copy is kept by {@link #setEmbedding(float[])},
-     *         so that the value changes only through the setter; EclipseLink does not see a change
-     *         made to the elements of a converted array.
+     * so that the value changes only through the setter; EclipseLink does not see a change
+     * made to the elements of a converted array.
      */
     @Nullable
     public float[] getEmbedding() {
@@ -218,6 +218,6 @@ public abstract class MappedMlblogsAnswer {
             insertable = true,
             updatable = true,
             length = COLUMN_DIMENSION_EMBEDDING * 16 + 1 // just for H2
-            )
+    )
     private float[] embedding;
 }

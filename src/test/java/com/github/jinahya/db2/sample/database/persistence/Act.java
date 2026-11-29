@@ -80,10 +80,10 @@ public class Act
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Projact.ATTRIBUTE_NAME_ACT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Projact> projacts;
 }

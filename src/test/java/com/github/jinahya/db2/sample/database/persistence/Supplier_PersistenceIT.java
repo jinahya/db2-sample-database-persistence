@@ -63,7 +63,7 @@ class Supplier_PersistenceIT
      */
     private void addr(final EntityManager entityManager, final Supplier entityInstance) {
         final var name = name(Supplier.TABLE_NAME, entityInstance.getSid(),
-                              Supplier.COLUMN_NAME_ADDR);
+                Supplier.COLUMN_NAME_ADDR);
         final var schema = XmlSchemaUtils.supplierinfo();
         {
             final var serialized = serialized(

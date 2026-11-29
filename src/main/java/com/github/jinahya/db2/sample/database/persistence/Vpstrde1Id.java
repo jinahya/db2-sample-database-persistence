@@ -89,9 +89,9 @@ public class Vpstrde1Id {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "proj1no=" + proj1no +
-               ",proj2no=" + proj2no +
-               '}';
+                "proj1no=" + proj1no +
+                ",proj2no=" + proj2no +
+                '}';
     }
 
     /**
@@ -100,7 +100,7 @@ public class Vpstrde1Id {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_PROJ1NO} and
-     *         {@value #ATTRIBUTE_NAME_PROJ2NO}.
+     * {@value #ATTRIBUTE_NAME_PROJ2NO}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -108,7 +108,7 @@ public class Vpstrde1Id {
             return false;
         }
         return Objects.equals(getProj1no(), that.getProj1no())
-               && Objects.equals(getProj2no(), that.getProj2no());
+                && Objects.equals(getProj2no(), that.getProj2no());
     }
 
     /**
@@ -116,7 +116,7 @@ public class Vpstrde1Id {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PROJ1NO} and
-     *         {@value #ATTRIBUTE_NAME_PROJ2NO}, consistent with {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_PROJ2NO}, consistent with {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

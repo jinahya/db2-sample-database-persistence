@@ -89,7 +89,7 @@ class Patient_PersistenceIT
                     em.flush();
                     final var read = embedding(em, patient.getPatientId());
                     log.debug("embedding of {}: {}..., changed to {}..., read back {}...",
-                              patient.getPatientId(), before[0], after[0], read[0]);
+                            patient.getPatientId(), before[0], after[0], read[0]);
                     assertThat(read)
                             .as("the embedding read back, after the change is flushed")
                             .isEqualTo(expected ? after : before);

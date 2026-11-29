@@ -37,6 +37,6 @@
  *
  * @author Jin Kwon &lt;onacit_at_gmail.com&gt;
  * @see <a href="https://www.ibm.com/docs/en/db2/12.1.x?topic=samples-sample-database">The SAMPLE
- *         database (Db2 12.1)</a>
+ * database (Db2 12.1)</a>
  */
 package com.github.jinahya.db2.sample.database.persistence.mapped;

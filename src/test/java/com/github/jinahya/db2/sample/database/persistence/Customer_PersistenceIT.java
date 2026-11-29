@@ -64,7 +64,7 @@ class Customer_PersistenceIT
      */
     private void info(final EntityManager entityManager, final Customer entityInstance) {
         final var name = name(Customer.TABLE_NAME, entityInstance.getCid(),
-                              Customer.COLUMN_NAME_INFO);
+                Customer.COLUMN_NAME_INFO);
         final var schema = XmlSchemaUtils.customerinfo();
         {
             final var serialized = serialized(
@@ -100,7 +100,7 @@ class Customer_PersistenceIT
             return;
         }
         final var name = name(Customer.TABLE_NAME, entityInstance.getCid(),
-                              Customer.COLUMN_NAME_HISTORY);
+                Customer.COLUMN_NAME_HISTORY);
         final var path = save(parse(text), name + ".xml");
         log.debug("history saved to {}", path.toAbsolutePath());
     }

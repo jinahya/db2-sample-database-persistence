@@ -121,8 +121,8 @@ public abstract class MappedEmpResume {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "resume=" + (resume == null ? null : resume.length() + " char(s)") +
-               '}';
+                "resume=" + (resume == null ? null : resume.length() + " char(s)") +
+                '}';
     }
 
     // -------------------------------------------------------------------------------------- resume

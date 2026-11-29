@@ -91,8 +91,8 @@ class EmpPhoto_PersistenceIT
                         reader.setInput(input, true, true);
                         final var read = reader.read(0);
                         log.debug("picture of {}, of {}, read by {} as {}: {}x{}", empno,
-                                  photoFormat, reader, reader.getFormatName(), read.getWidth(),
-                                  read.getHeight());
+                                photoFormat, reader, reader.getFormatName(), read.getWidth(),
+                                read.getHeight());
                         assertThat(read.getWidth()).isPositive();
                         assertThat(read.getHeight()).isPositive();
                     } finally {
@@ -121,7 +121,7 @@ class EmpPhoto_PersistenceIT
                     writer.dispose();
                 }
                 log.debug("picture of {} written by {} to {}", empno, writer,
-                          written.toAbsolutePath());
+                        written.toAbsolutePath());
                 final var reread = ImageIO.read(written.toFile());
                 assertThat(reread).isNotNull();
                 assertThat(reread.getWidth()).isEqualTo(image.getWidth());

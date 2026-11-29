@@ -192,11 +192,11 @@ public abstract class MappedVempprojact {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_EMPNO + ", "
-            + COLUMN_NAME_PROJNO + ", "
-            + COLUMN_NAME_ACTNO + ", "
-            + COLUMN_NAME_EMPTIME + ", "
-            + COLUMN_NAME_EMSTDATE + ", "
-            + COLUMN_NAME_EMENDATE;
+                    + COLUMN_NAME_PROJNO + ", "
+                    + COLUMN_NAME_ACTNO + ", "
+                    + COLUMN_NAME_EMPTIME + ", "
+                    + COLUMN_NAME_EMSTDATE + ", "
+                    + COLUMN_NAME_EMENDATE;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -238,13 +238,13 @@ public abstract class MappedVempprojact {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",projno=" + projno +
-               ",actno=" + actno +
-               ",emptime=" + emptime +
-               ",emstdate=" + emstdate +
-               ",emendate=" + emendate +
-               '}';
+                "empno=" + empno +
+                ",projno=" + projno +
+                ",actno=" + actno +
+                ",emptime=" + emptime +
+                ",emstdate=" + emstdate +
+                ",emendate=" + emendate +
+                '}';
     }
 
     // --------------------------------------------------------------------------------------- empno

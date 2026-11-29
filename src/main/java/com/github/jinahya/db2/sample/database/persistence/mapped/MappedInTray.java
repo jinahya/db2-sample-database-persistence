@@ -143,9 +143,9 @@ public abstract class MappedInTray {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_RECEIVED + ", "
-            + COLUMN_NAME_SOURCE + ", "
-            + COLUMN_NAME_SUBJECT + ", "
-            + COLUMN_NAME_NOTE_TEXT;
+                    + COLUMN_NAME_SOURCE + ", "
+                    + COLUMN_NAME_SUBJECT + ", "
+                    + COLUMN_NAME_NOTE_TEXT;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -181,11 +181,11 @@ public abstract class MappedInTray {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "received=" + received +
-               ",source=" + source +
-               ",subject=" + subject +
-               ",noteText=" + noteText +
-               '}';
+                "received=" + received +
+                ",source=" + source +
+                ",subject=" + subject +
+                ",noteText=" + noteText +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------ received

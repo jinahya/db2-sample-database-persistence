@@ -201,12 +201,12 @@ public abstract class MappedDepartment {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "deptno=" + deptno +
-               ",deptname=" + deptname +
-               ",mgrno=" + mgrno +
-               ",admrdept=" + admrdept +
-               ",location=" + location +
-               '}';
+                "deptno=" + deptno +
+                ",deptname=" + deptname +
+                ",mgrno=" + mgrno +
+                ",admrdept=" + admrdept +
+                ",location=" + location +
+                '}';
     }
 
     /**
@@ -229,7 +229,7 @@ public abstract class MappedDepartment {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_DEPTNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -296,8 +296,8 @@ public abstract class MappedDepartment {
      *
      * @param mgrno new value for {@value #ATTRIBUTE_NAME_MGRNO} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setMgrno(@Nullable final String mgrno) {
         this.mgrno = mgrno;
@@ -314,8 +314,8 @@ public abstract class MappedDepartment {
      *
      * @param admrdept new value for {@value #ATTRIBUTE_NAME_ADMRDEPT} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setAdmrdept(@Nullable final String admrdept) {
         this.admrdept = admrdept;

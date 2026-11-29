@@ -131,7 +131,7 @@ public abstract class MappedSale {
      * The minimum value of the {@value #ATTRIBUTE_NAME_SALES} attribute. The value is {@value}.
      *
      * @implNote "Number of sales", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final int ATTRIBUTE_MIN_SALES = 0;
 
@@ -143,9 +143,9 @@ public abstract class MappedSale {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_SALES_DATE + ", "
-            + COLUMN_NAME_SALES_PERSON + ", "
-            + COLUMN_NAME_REGION + ", "
-            + COLUMN_NAME_SALES;
+                    + COLUMN_NAME_SALES_PERSON + ", "
+                    + COLUMN_NAME_REGION + ", "
+                    + COLUMN_NAME_SALES;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -181,11 +181,11 @@ public abstract class MappedSale {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "salesDate=" + salesDate +
-               ",salesPerson=" + salesPerson +
-               ",region=" + region +
-               ",sales=" + sales +
-               '}';
+                "salesDate=" + salesDate +
+                ",salesPerson=" + salesPerson +
+                ",region=" + region +
+                ",sales=" + sales +
+                '}';
     }
 
     // ----------------------------------------------------------------------------------- salesDate

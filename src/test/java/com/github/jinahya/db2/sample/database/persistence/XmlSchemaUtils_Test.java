@@ -51,13 +51,13 @@ class XmlSchemaUtils_Test {
     private static Stream<Arguments> getSchemaArguments() {
         return Stream.of(
                 Arguments.of(Customerinfo.class, "customer.xsd",
-                             (Supplier<Schema>) XmlSchemaUtils::customerinfo),
+                        (Supplier<Schema>) XmlSchemaUtils::customerinfo),
                 Arguments.of(Product.class, "product.xsd",
-                             (Supplier<Schema>) XmlSchemaUtils::product),
+                        (Supplier<Schema>) XmlSchemaUtils::product),
                 Arguments.of(PurchaseOrder.class, "porder.xsd",
-                             (Supplier<Schema>) XmlSchemaUtils::purchaseOrder),
+                        (Supplier<Schema>) XmlSchemaUtils::purchaseOrder),
                 Arguments.of(Supplierinfo.class, "supplier.xsd",
-                             (Supplier<Schema>) XmlSchemaUtils::supplierinfo)
+                        (Supplier<Schema>) XmlSchemaUtils::supplierinfo)
         );
     }
 

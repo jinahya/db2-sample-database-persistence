@@ -159,7 +159,7 @@ public abstract class MappedEmpprojact {
      * The maximum value of the {@value #ATTRIBUTE_NAME_EMPTIME} attribute. The value is {@value}.
      *
      * @implNote "Proportion of employee's time spent on project", as the documentation of
-     *         the {@code SAMPLE} database describes the column; the database does not enforce it.
+     * the {@code SAMPLE} database describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MAX_EMPTIME = "1";
 
@@ -167,7 +167,7 @@ public abstract class MappedEmpprojact {
      * The minimum value of the {@value #ATTRIBUTE_NAME_EMPTIME} attribute. The value is {@value}.
      *
      * @implNote "Proportion of employee's time spent on project", as the documentation of
-     *         the {@code SAMPLE} database describes the column; the database does not enforce it.
+     * the {@code SAMPLE} database describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_EMPTIME = "0";
 
@@ -207,11 +207,11 @@ public abstract class MappedEmpprojact {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_EMPNO + ", "
-            + COLUMN_NAME_PROJNO + ", "
-            + COLUMN_NAME_ACTNO + ", "
-            + COLUMN_NAME_EMPTIME + ", "
-            + COLUMN_NAME_EMSTDATE + ", "
-            + COLUMN_NAME_EMENDATE;
+                    + COLUMN_NAME_PROJNO + ", "
+                    + COLUMN_NAME_ACTNO + ", "
+                    + COLUMN_NAME_EMPTIME + ", "
+                    + COLUMN_NAME_EMSTDATE + ", "
+                    + COLUMN_NAME_EMENDATE;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -253,13 +253,13 @@ public abstract class MappedEmpprojact {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",projno=" + projno +
-               ",actno=" + actno +
-               ",emptime=" + emptime +
-               ",emstdate=" + emstdate +
-               ",emendate=" + emendate +
-               '}';
+                "empno=" + empno +
+                ",projno=" + projno +
+                ",actno=" + actno +
+                ",emptime=" + emptime +
+                ",emstdate=" + emstdate +
+                ",emendate=" + emendate +
+                '}';
     }
 
     // --------------------------------------------------------------------------------------- empno

@@ -158,10 +158,10 @@ public abstract class MappedOrg {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_DEPTNUMB + ", "
-            + COLUMN_NAME_DEPTNAME + ", "
-            + COLUMN_NAME_MANAGER + ", "
-            + COLUMN_NAME_DIVISION + ", "
-            + COLUMN_NAME_LOCATION;
+                    + COLUMN_NAME_DEPTNAME + ", "
+                    + COLUMN_NAME_MANAGER + ", "
+                    + COLUMN_NAME_DIVISION + ", "
+                    + COLUMN_NAME_LOCATION;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -200,12 +200,12 @@ public abstract class MappedOrg {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "deptnumb=" + deptnumb +
-               ",deptname=" + deptname +
-               ",manager=" + manager +
-               ",division=" + division +
-               ",location=" + location +
-               '}';
+                "deptnumb=" + deptnumb +
+                ",deptname=" + deptname +
+                ",manager=" + manager +
+                ",division=" + division +
+                ",location=" + location +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------ deptnumb

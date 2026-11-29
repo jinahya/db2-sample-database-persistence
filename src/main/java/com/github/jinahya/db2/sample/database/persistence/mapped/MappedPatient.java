@@ -362,13 +362,13 @@ public abstract class MappedPatient {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_PATIENT_ID + ", "
-            + COLUMN_NAME_NAME + ", "
-            + COLUMN_NAME_AGE + ", "
-            + COLUMN_NAME_GENDER + ", "
-            + COLUMN_NAME_CHOLESTEROL_LEVEL + ", "
-            + COLUMN_NAME_BLOOD_PRESSURE + ", "
-            + COLUMN_NAME_SMOKING_STATUS + ", "
-            + COLUMN_NAME_EMBEDDING;
+                    + COLUMN_NAME_NAME + ", "
+                    + COLUMN_NAME_AGE + ", "
+                    + COLUMN_NAME_GENDER + ", "
+                    + COLUMN_NAME_CHOLESTEROL_LEVEL + ", "
+                    + COLUMN_NAME_BLOOD_PRESSURE + ", "
+                    + COLUMN_NAME_SMOKING_STATUS + ", "
+                    + COLUMN_NAME_EMBEDDING;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -417,14 +417,14 @@ public abstract class MappedPatient {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "patientId=" + patientId +
-               ",name=" + name +
-               ",age=" + age +
-               ",gender=" + gender +
-               ",cholesterolLevel=" + cholesterolLevel +
-               ",bloodPressure=" + bloodPressure +
-               ",smokingStatus=" + smokingStatus +
-               '}';
+                "patientId=" + patientId +
+                ",name=" + name +
+                ",age=" + age +
+                ",gender=" + gender +
+                ",cholesterolLevel=" + cholesterolLevel +
+                ",bloodPressure=" + bloodPressure +
+                ",smokingStatus=" + smokingStatus +
+                '}';
     }
 
     // ----------------------------------------------------------------------------------- patientId
@@ -585,10 +585,10 @@ public abstract class MappedPatient {
      * Returns a copy of current value of {@value #ATTRIBUTE_NAME_EMBEDDING} attribute.
      *
      * @return a copy of current value of {@value #ATTRIBUTE_NAME_EMBEDDING} attribute; {@code null}
-     *         when it is {@code null}.
+     * when it is {@code null}.
      * @implNote A copy is returned, and a copy is kept by {@link #setEmbedding(float[])},
-     *         so that the value changes only through the setter; EclipseLink does not see a change
-     *         made to the elements of a converted array.
+     * so that the value changes only through the setter; EclipseLink does not see a change
+     * made to the elements of a converted array.
      */
     @Nullable
     public float[] getEmbedding() {
@@ -693,6 +693,6 @@ public abstract class MappedPatient {
             insertable = true,
             updatable = true,
             length = COLUMN_DIMENSION_EMBEDDING * 16 + 1 // just for H2
-            )
+    )
     private float[] embedding;
 }

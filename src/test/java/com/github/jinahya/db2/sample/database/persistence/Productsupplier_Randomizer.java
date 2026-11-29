@@ -48,7 +48,7 @@ class Productsupplier_Randomizer
         final var instance = super.get();
         // the product's and the supplier's, which the persister sets
         instance.setId(ProductsupplierId.of(__Randomizer_Utils.string(10),
-                                            __Randomizer_Utils.string(10)));
+                __Randomizer_Utils.string(10)));
         return instance;
     }
 }

@@ -73,8 +73,8 @@ public class Vastrde1
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               '}';
+                "id=" + id +
+                '}';
     }
 
     /**
@@ -97,7 +97,7 @@ public class Vastrde1
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

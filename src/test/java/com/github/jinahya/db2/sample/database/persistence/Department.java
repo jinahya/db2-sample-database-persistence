@@ -148,8 +148,8 @@ public class Department
     public void setAdministrativeDepartment(final Department administrativeDepartment) {
         this.administrativeDepartment = administrativeDepartment;
         setAdmrdept(Optional.ofNullable(administrativeDepartment)
-                            .map(Department::getDeptno)
-                            .orElse(null));
+                .map(Department::getDeptno)
+                .orElse(null));
     }
 
     // ----------------------------------------------------------------------------------- employees
@@ -187,7 +187,7 @@ public class Department
      * Replaces the departments which this department administers with the specified value.
      *
      * @param administeredDepartments new value for the departments which this department
-     * administers.
+     *                                administers.
      */
     public void setAdministeredDepartments(final List<Department> administeredDepartments) {
         this.administeredDepartments = administeredDepartments;
@@ -218,10 +218,10 @@ public class Department
     @Valid
     @ManyToOne(optional = true, fetch = FetchType.LAZY)
     @JoinColumn(name = Department.COLUMN_NAME_MGRNO,
-                referencedColumnName = Employee.COLUMN_NAME_EMPNO,
-                nullable = true,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Employee.COLUMN_NAME_EMPNO,
+            nullable = true,
+            insertable = true,
+            updatable = true
     )
     private Employee manager;
 
@@ -230,37 +230,37 @@ public class Department
     @NotNull
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Department.COLUMN_NAME_ADMRDEPT,
-                referencedColumnName = Department.COLUMN_NAME_DEPTNO,
-                nullable = false,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Department.COLUMN_NAME_DEPTNO,
+            nullable = false,
+            insertable = true,
+            updatable = true
     )
     private Department administrativeDepartment;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Employee.ATTRIBUTE_NAME_WORKDEPT_DEPARTMENT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Employee> employees;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Department.ATTRIBUTE_NAME_ADMINISTRATIVE_DEPARTMENT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Department> administeredDepartments;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Project.ATTRIBUTE_NAME_DEPARTMENT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Project> projects;
 }

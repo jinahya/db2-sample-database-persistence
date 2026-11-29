@@ -203,10 +203,10 @@ public class Project
     @NotNull
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Project.COLUMN_NAME_DEPTNO,
-                referencedColumnName = Department.COLUMN_NAME_DEPTNO,
-                nullable = false,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Department.COLUMN_NAME_DEPTNO,
+            nullable = false,
+            insertable = true,
+            updatable = true
     )
     private Department department;
 
@@ -215,10 +215,10 @@ public class Project
     @NotNull
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Project.COLUMN_NAME_RESPEMP,
-                referencedColumnName = Employee.COLUMN_NAME_EMPNO,
-                nullable = false,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Employee.COLUMN_NAME_EMPNO,
+            nullable = false,
+            insertable = true,
+            updatable = true
     )
     private Employee responsibleEmployee;
 
@@ -227,28 +227,28 @@ public class Project
     @Valid
     @ManyToOne(optional = true, fetch = FetchType.LAZY)
     @JoinColumn(name = Project.COLUMN_NAME_MAJPROJ,
-                referencedColumnName = Project.COLUMN_NAME_PROJNO,
-                nullable = true,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Project.COLUMN_NAME_PROJNO,
+            nullable = true,
+            insertable = true,
+            updatable = true
     )
     private Project majorProject;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Project.ATTRIBUTE_NAME_MAJOR_PROJECT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Project> subprojects;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Projact.ATTRIBUTE_NAME_PROJECT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Projact> projacts;
 }

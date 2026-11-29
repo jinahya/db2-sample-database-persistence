@@ -97,6 +97,6 @@ public abstract class MappedProductsupplier {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               '}';
+                '}';
     }
 }

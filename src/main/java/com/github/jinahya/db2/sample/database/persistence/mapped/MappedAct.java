@@ -124,10 +124,10 @@ public abstract class MappedAct {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "actno=" + actno +
-               ",actkwd=" + actkwd +
-               ",actdesc=" + actdesc +
-               '}';
+                "actno=" + actno +
+                ",actkwd=" + actkwd +
+                ",actdesc=" + actdesc +
+                '}';
     }
 
     /**
@@ -150,7 +150,7 @@ public abstract class MappedAct {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ACTNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

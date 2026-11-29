@@ -214,8 +214,8 @@ public abstract class MappedEmployee {
      * {@value}.
      *
      * @implNote four digits, as the table's {@code NUMBER} check constraint,
-     *         {@code PHONENO >= '0000' AND PHONENO <= '9999'}, means it; the constraint compares
-     *         the text, so it lets through what is not a digit, which this does not.
+     * {@code PHONENO >= '0000' AND PHONENO <= '9999'}, means it; the constraint compares
+     * the text, so it lets through what is not a digit, which this does not.
      */
     public static final String ATTRIBUTE_REGEXP_PHONENO = "[0-9]{4}";
 
@@ -258,8 +258,8 @@ public abstract class MappedEmployee {
      * in {@value #COLUMN_LENGTH_JOB} characters.
      *
      * @implNote The database does not restrict the column to these values; the column is a
-     *         {@code CHAR}, which the database pads with spaces, and each provider reads the padded
-     *         value back as the constant.
+     * {@code CHAR}, which the database pads with spaces, and each provider reads the padded
+     * value back as the constant.
      */
     public enum Job {
 
@@ -322,7 +322,7 @@ public abstract class MappedEmployee {
      * The minimum value of the {@value #ATTRIBUTE_NAME_EDLEVEL} attribute. The value is {@value}.
      *
      * @implNote "Number of years of formal education", as the documentation of the
-     *         {@code SAMPLE} database describes the column; the database does not enforce it.
+     * {@code SAMPLE} database describes the column; the database does not enforce it.
      */
     public static final int ATTRIBUTE_MIN_EDLEVEL = 0;
 
@@ -350,7 +350,7 @@ public abstract class MappedEmployee {
      * {@link Enum#name() name} is the column value it represents.
      *
      * @implNote "Sex (M male, F female)", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public enum Sex {
 
@@ -419,7 +419,7 @@ public abstract class MappedEmployee {
      * The minimum value of the {@value #ATTRIBUTE_NAME_SALARY} attribute. The value is {@value}.
      *
      * @implNote "Yearly salary", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_SALARY = "0";
 
@@ -463,7 +463,7 @@ public abstract class MappedEmployee {
      * The minimum value of the {@value #ATTRIBUTE_NAME_BONUS} attribute. The value is {@value}.
      *
      * @implNote "Yearly bonus", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_BONUS = "0";
 
@@ -507,7 +507,7 @@ public abstract class MappedEmployee {
      * The minimum value of the {@value #ATTRIBUTE_NAME_COMM} attribute. The value is {@value}.
      *
      * @implNote "Yearly commission", as the documentation of the {@code SAMPLE} database
-     *         describes the column; the database does not enforce it.
+     * describes the column; the database does not enforce it.
      */
     public static final String ATTRIBUTE_DECIMAL_MIN_COMM = "0";
 
@@ -525,21 +525,21 @@ public abstract class MappedEmployee {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",firstnme=" + firstnme +
-               ",midinit=" + midinit +
-               ",lastname=" + lastname +
-               ",workdept=" + workdept +
-               ",phoneno=" + phoneno +
-               ",hiredate=" + hiredate +
-               ",job=" + job +
-               ",edlevel=" + edlevel +
-               ",sex=" + sex +
-               ",birthdate=" + birthdate +
-               ",salary=" + salary +
-               ",bonus=" + bonus +
-               ",comm=" + comm +
-               '}';
+                "empno=" + empno +
+                ",firstnme=" + firstnme +
+                ",midinit=" + midinit +
+                ",lastname=" + lastname +
+                ",workdept=" + workdept +
+                ",phoneno=" + phoneno +
+                ",hiredate=" + hiredate +
+                ",job=" + job +
+                ",edlevel=" + edlevel +
+                ",sex=" + sex +
+                ",birthdate=" + birthdate +
+                ",salary=" + salary +
+                ",bonus=" + bonus +
+                ",comm=" + comm +
+                '}';
     }
 
     /**
@@ -562,7 +562,7 @@ public abstract class MappedEmployee {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -690,8 +690,8 @@ public abstract class MappedEmployee {
      *
      * @param workdept new value for {@value #ATTRIBUTE_NAME_WORKDEPT} attribute.
      * @apiNote The column is mapped read-only here, and written through the association of
-     *         an extending entity, whose setter calls this, so that this attribute stays consistent
-     *         with the association.
+     * an extending entity, whose setter calls this, so that this attribute stays consistent
+     * with the association.
      */
     protected void setWorkdept(@Nullable final String workdept) {
         this.workdept = workdept;

@@ -80,10 +80,10 @@ public class Product
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Productsupplier.ATTRIBUTE_NAME_PRODUCT,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Productsupplier> productsuppliers;
 }

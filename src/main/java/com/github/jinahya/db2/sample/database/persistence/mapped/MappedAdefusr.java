@@ -101,7 +101,7 @@ public abstract class MappedAdefusr {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_WORKDEPT + ", "
-            + COLUMN_NAME_NO_OF_EMPLOYEES;
+                    + COLUMN_NAME_NO_OF_EMPLOYEES;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -131,9 +131,9 @@ public abstract class MappedAdefusr {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "workdept=" + workdept +
-               ",noOfEmployees=" + noOfEmployees +
-               '}';
+                "workdept=" + workdept +
+                ",noOfEmployees=" + noOfEmployees +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------ workdept

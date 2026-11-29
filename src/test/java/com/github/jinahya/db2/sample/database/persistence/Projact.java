@@ -103,8 +103,8 @@ public class Projact
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "id=" + id +
-               '}';
+                "id=" + id +
+                '}';
     }
 
     /**
@@ -127,7 +127,7 @@ public class Projact
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_ID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -175,9 +175,9 @@ public class Projact
      *
      * @param project new value for the project.
      * @implNote The association maps the project number of the identifier
-     *         ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
-     *         this instance is persisted; this sets it as well, so that the identifier is complete
-     *         before then.
+     * ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
+     * this instance is persisted; this sets it as well, so that the identifier is complete
+     * before then.
      */
     public void setProject(final Project project) {
         this.project = project;
@@ -202,9 +202,9 @@ public class Projact
      *
      * @param act new value for the activity.
      * @implNote The association maps the activity number of the identifier
-     *         ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
-     *         this instance is persisted; this sets it as well, so that the identifier is complete
-     *         before then.
+     * ({@link jakarta.persistence.MapsId @MapsId}), which the provider sets from it when
+     * this instance is persisted; this sets it as well, so that the identifier is complete
+     * before then.
      */
     public void setAct(final Act act) {
         this.act = act;
@@ -226,10 +226,10 @@ public class Projact
     @MapsId(ProjactId.ATTRIBUTE_NAME_PROJNO)
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Projact.COLUMN_NAME_PROJNO,
-                referencedColumnName = Project.COLUMN_NAME_PROJNO,
-                nullable = false,
-                insertable = true,
-                updatable = false
+            referencedColumnName = Project.COLUMN_NAME_PROJNO,
+            nullable = false,
+            insertable = true,
+            updatable = false
     )
     private Project project;
 
@@ -242,10 +242,10 @@ public class Projact
     @MapsId(ProjactId.ATTRIBUTE_NAME_ACTNO)
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = Projact.COLUMN_NAME_ACTNO,
-                referencedColumnName = Act.COLUMN_NAME_ACTNO,
-                nullable = false,
-                insertable = true,
-                updatable = false
+            referencedColumnName = Act.COLUMN_NAME_ACTNO,
+            nullable = false,
+            insertable = true,
+            updatable = false
     )
     private Act act;
 }

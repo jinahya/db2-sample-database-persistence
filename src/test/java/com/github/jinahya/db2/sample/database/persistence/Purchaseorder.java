@@ -84,10 +84,10 @@ public class Purchaseorder
     @Valid
     @ManyToOne(optional = true, fetch = FetchType.LAZY)
     @JoinColumn(name = Purchaseorder.COLUMN_NAME_CUSTID,
-                referencedColumnName = Customer.COLUMN_NAME_CID,
-                nullable = true,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Customer.COLUMN_NAME_CID,
+            nullable = true,
+            insertable = true,
+            updatable = true
     )
     private Customer customer;
 }

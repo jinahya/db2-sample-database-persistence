@@ -59,11 +59,11 @@ class PersistenceUnit_IT {
                             .getSingleResult()).longValue();
             final var actual =
                     entityManager.createQuery("SELECT COUNT(e) FROM " + e.getName() + " e",
-                                              Long.class)
+                                    Long.class)
                             .getSingleResult();
             assertThat(actual).as("row count of %s", e.getName()).isEqualTo(expected);
             final var page = entityManager.createQuery("SELECT e FROM " + e.getName() + " e",
-                                                       e.getJavaType())
+                            e.getJavaType())
                     .setFirstResult(1)
                     .setMaxResults(3)
                     .getResultList();
@@ -121,22 +121,22 @@ class PersistenceUnit_IT {
         for (final var c : entityManager.createQuery("SELECT c FROM Customer c", Customer.class)
                 .getResultList()) {
             customer.validate(source(new CustomerinfoStringAttributeConverter()
-                                             .convertToDatabaseColumn(c.getInfo())));
+                    .convertToDatabaseColumn(c.getInfo())));
         }
         for (final var p : entityManager.createQuery("SELECT p FROM Product p", Product.class)
                 .getResultList()) {
             product.validate(source(new ProductStringAttributeConverter()
-                                            .convertToDatabaseColumn(p.getDescription())));
+                    .convertToDatabaseColumn(p.getDescription())));
         }
         for (final var o : entityManager.createQuery("SELECT o FROM Purchaseorder o",
-                                                     Purchaseorder.class).getResultList()) {
+                Purchaseorder.class).getResultList()) {
             porder.validate(source(new PurchaseOrderStringAttributeConverter()
-                                           .convertToDatabaseColumn(o.getPorder())));
+                    .convertToDatabaseColumn(o.getPorder())));
         }
         for (final var s : entityManager.createQuery("SELECT s FROM Supplier s", Supplier.class)
                 .getResultList()) {
             supplier.validate(source(new SupplierinfoStringAttributeConverter()
-                                             .convertToDatabaseColumn(s.getAddr())));
+                    .convertToDatabaseColumn(s.getAddr())));
         }
     }
 
@@ -164,7 +164,7 @@ class PersistenceUnit_IT {
         final var purchaseOrder = new Purchaseorder_Randomizer().get();
         purchaseOrder.setPoid(9999L);
         final var found = insertAndFind(purchaseOrder, Purchaseorder.class,
-                                        purchaseOrder.getPoid());
+                purchaseOrder.getPoid());
         assertThat(found.getPorder()).isNotNull().isEqualTo(purchaseOrder.getPorder());
     }
 
@@ -192,7 +192,7 @@ class PersistenceUnit_IT {
     @Test
     void embeddedId_() {
         final var photo = entityManager.find(EmpPhoto.class,
-                                             EmpPhotoId.of("000130", "bitmap"));
+                EmpPhotoId.of("000130", "bitmap"));
         assertThat(photo).isNotNull();
         assertThat(photo.getEmployee().getLastname()).isEqualTo("QUINTANA");
     }

@@ -70,9 +70,9 @@ public class Vastrde2
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "dept1no=" + dept1no +
-               ",emp2no=" + emp2no +
-               '}';
+                "dept1no=" + dept1no +
+                ",emp2no=" + emp2no +
+                '}';
     }
 
     /**
@@ -81,7 +81,7 @@ public class Vastrde2
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_DEPT1NO} and
-     *         {@value #ATTRIBUTE_NAME_EMP2NO}, the identifier.
+     * {@value #ATTRIBUTE_NAME_EMP2NO}, the identifier.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -89,7 +89,7 @@ public class Vastrde2
             return false;
         }
         return Objects.equals(getDept1no(), that.getDept1no())
-               && Objects.equals(getEmp2no(), that.getEmp2no());
+                && Objects.equals(getEmp2no(), that.getEmp2no());
     }
 
     /**
@@ -97,7 +97,7 @@ public class Vastrde2
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_DEPT1NO} and
-     *         {@value #ATTRIBUTE_NAME_EMP2NO}, consistent with {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_EMP2NO}, consistent with {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

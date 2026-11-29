@@ -82,8 +82,8 @@ public final class ___Xml_TestUtils {
      * @param id            the identifier of the row.
      * @return the document stored in the column; {@code null} when the column is {@code null}.
      * @implNote The document is serialized as a {@code VARCHAR}, not a {@code CLOB}, which
-     *         the driver closes before the query returns it; the longest in the sample is 458
-     *         characters.
+     * the driver closes before the query returns it; the longest in the sample is 458
+     * characters.
      */
     public static String serialized(final EntityManager entityManager, final String table,
                                     final String column, final String idColumn,
@@ -91,8 +91,8 @@ public final class ___Xml_TestUtils {
         Objects.requireNonNull(entityManager, "entityManager is null");
         return (String) entityManager.createNativeQuery(
                         "SELECT XMLSERIALIZE(" + column + " AS VARCHAR(32672))" +
-                        " FROM " + table +
-                        " WHERE " + idColumn + " = ?1")
+                                " FROM " + table +
+                                " WHERE " + idColumn + " = ?1")
                 .setParameter(1, id)
                 .getSingleResult();
     }

@@ -229,14 +229,14 @@ public abstract class MappedProduct {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "pid=" + pid +
-               ",name=" + name +
-               ",price=" + price +
-               ",promoprice=" + promoprice +
-               ",promostart=" + promostart +
-               ",promoend=" + promoend +
-               ",description=" + description +
-               '}';
+                "pid=" + pid +
+                ",name=" + name +
+                ",price=" + price +
+                ",promoprice=" + promoprice +
+                ",promostart=" + promostart +
+                ",promoend=" + promoend +
+                ",description=" + description +
+                '}';
     }
 
     /**
@@ -259,7 +259,7 @@ public abstract class MappedProduct {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PID}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {
@@ -493,6 +493,6 @@ public abstract class MappedProduct {
             insertable = true,
             updatable = true,
             length = 1048576 // just for H2
-            )
+    )
     private Product description;
 }

@@ -189,12 +189,12 @@ public abstract class MappedVemp {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",firstnme=" + firstnme +
-               ",midinit=" + midinit +
-               ",lastname=" + lastname +
-               ",workdept=" + workdept +
-               '}';
+                "empno=" + empno +
+                ",firstnme=" + firstnme +
+                ",midinit=" + midinit +
+                ",lastname=" + lastname +
+                ",workdept=" + workdept +
+                '}';
     }
 
     /**
@@ -217,7 +217,7 @@ public abstract class MappedVemp {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPNO}, consistent with
-     *         {@link #equals(Object)}.
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

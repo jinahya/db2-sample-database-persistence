@@ -63,7 +63,7 @@ class Purchaseorder_PersistenceIT
      */
     private void porder(final EntityManager entityManager, final Purchaseorder entityInstance) {
         final var name = name(Purchaseorder.TABLE_NAME, entityInstance.getPoid(),
-                              Purchaseorder.COLUMN_NAME_PORDER);
+                Purchaseorder.COLUMN_NAME_PORDER);
         final var schema = XmlSchemaUtils.purchaseOrder();
         {
             final var serialized = serialized(

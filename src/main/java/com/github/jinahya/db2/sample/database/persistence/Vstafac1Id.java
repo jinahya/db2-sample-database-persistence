@@ -103,10 +103,10 @@ public class Vstafac1Id {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",actno=" + actno +
-               ",stdate=" + stdate +
-               '}';
+                "projno=" + projno +
+                ",actno=" + actno +
+                ",stdate=" + stdate +
+                '}';
     }
 
     /**
@@ -115,7 +115,7 @@ public class Vstafac1Id {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_PROJNO} and
-     *         {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_STDATE}.
+     * {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_STDATE}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -123,8 +123,8 @@ public class Vstafac1Id {
             return false;
         }
         return Objects.equals(getProjno(), that.getProjno())
-               && Objects.equals(getActno(), that.getActno())
-               && Objects.equals(getStdate(), that.getStdate());
+                && Objects.equals(getActno(), that.getActno())
+                && Objects.equals(getStdate(), that.getStdate());
     }
 
     /**
@@ -132,8 +132,8 @@ public class Vstafac1Id {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_PROJNO} and
-     *         {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_STDATE}, consistent with
-     *         {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_ACTNO} and {@value #ATTRIBUTE_NAME_STDATE}, consistent with
+     * {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

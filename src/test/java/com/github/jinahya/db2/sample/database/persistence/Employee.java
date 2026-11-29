@@ -209,46 +209,46 @@ public class Employee
     @Valid
     @ManyToOne(optional = true, fetch = FetchType.LAZY)
     @JoinColumn(name = Employee.COLUMN_NAME_WORKDEPT,
-                referencedColumnName = Department.COLUMN_NAME_DEPTNO,
-                nullable = true,
-                insertable = true,
-                updatable = true
+            referencedColumnName = Department.COLUMN_NAME_DEPTNO,
+            nullable = true,
+            insertable = true,
+            updatable = true
     )
     private Department workdeptDepartment;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Department.ATTRIBUTE_NAME_MANAGER,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Department> managedDepartments;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = Project.ATTRIBUTE_NAME_RESPONSIBLE_EMPLOYEE,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull Project> responsibleProjects;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = EmpPhoto.ATTRIBUTE_NAME_EMPLOYEE,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull EmpPhoto> empPhotos;
 
     // ---------------------------------------------------------------------------------------------
     @OneToMany(mappedBy = EmpResume.ATTRIBUTE_NAME_EMPLOYEE,
-               fetch = FetchType.LAZY,
-               cascade = {
-               },
-               orphanRemoval = false
+            fetch = FetchType.LAZY,
+            cascade = {
+            },
+            orphanRemoval = false
     )
     private List<@Valid @NotNull EmpResume> empResumes;
 }

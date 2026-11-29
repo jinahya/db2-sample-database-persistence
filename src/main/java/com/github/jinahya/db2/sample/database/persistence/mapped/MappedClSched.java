@@ -94,8 +94,8 @@ public abstract class MappedClSched {
      * The minimum value of the {@value #ATTRIBUTE_NAME_DAY} attribute. The value is {@value}.
      *
      * @implNote The column is a day number of a four-day schedule, as the documentation of
-     *         the {@code SAMPLE} database describes it; the database does not enforce it, with no
-     *         check constraint, and the installed rows hold {@code 1} to {@code 4}.
+     * the {@code SAMPLE} database describes it; the database does not enforce it, with no
+     * check constraint, and the installed rows hold {@code 1} to {@code 4}.
      */
     public static final int ATTRIBUTE_MIN_DAY = 1;
 
@@ -103,8 +103,8 @@ public abstract class MappedClSched {
      * The maximum value of the {@value #ATTRIBUTE_NAME_DAY} attribute. The value is {@value}.
      *
      * @implNote The column is a day number of a four-day schedule, as the documentation of
-     *         the {@code SAMPLE} database describes it; the database does not enforce it, with no
-     *         check constraint, and the installed rows hold {@code 1} to {@code 4}.
+     * the {@code SAMPLE} database describes it; the database does not enforce it, with no
+     * check constraint, and the installed rows hold {@code 1} to {@code 4}.
      */
     public static final int ATTRIBUTE_MAX_DAY = 4;
 
@@ -144,9 +144,9 @@ public abstract class MappedClSched {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_CLASS_CODE + ", "
-            + COLUMN_NAME_DAY + ", "
-            + COLUMN_NAME_STARTING + ", "
-            + COLUMN_NAME_ENDING;
+                    + COLUMN_NAME_DAY + ", "
+                    + COLUMN_NAME_STARTING + ", "
+                    + COLUMN_NAME_ENDING;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -182,11 +182,11 @@ public abstract class MappedClSched {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "classCode=" + classCode +
-               ",day=" + day +
-               ",starting=" + starting +
-               ",ending=" + ending +
-               '}';
+                "classCode=" + classCode +
+                ",day=" + day +
+                ",starting=" + starting +
+                ",ending=" + ending +
+                '}';
     }
 
     // ----------------------------------------------------------------------------------- classCode

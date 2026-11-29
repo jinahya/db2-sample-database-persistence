@@ -312,16 +312,16 @@ public abstract class MappedVstafac2 {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_PROJNO + ", "
-            + COLUMN_NAME_ACTNO + ", "
-            + COLUMN_NAME_ACTDESC + ", "
-            + COLUMN_NAME_EMPNO + ", "
-            + COLUMN_NAME_FIRSTNME + ", "
-            + COLUMN_NAME_MIDINIT + ", "
-            + COLUMN_NAME_LASTNAME + ", "
-            + COLUMN_NAME_EMPTIME + ", "
-            + COLUMN_NAME_STDATE + ", "
-            + COLUMN_NAME_ENDATE + ", "
-            + COLUMN_NAME_TYPE;
+                    + COLUMN_NAME_ACTNO + ", "
+                    + COLUMN_NAME_ACTDESC + ", "
+                    + COLUMN_NAME_EMPNO + ", "
+                    + COLUMN_NAME_FIRSTNME + ", "
+                    + COLUMN_NAME_MIDINIT + ", "
+                    + COLUMN_NAME_LASTNAME + ", "
+                    + COLUMN_NAME_EMPTIME + ", "
+                    + COLUMN_NAME_STDATE + ", "
+                    + COLUMN_NAME_ENDATE + ", "
+                    + COLUMN_NAME_TYPE;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -378,18 +378,18 @@ public abstract class MappedVstafac2 {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "projno=" + projno +
-               ",actno=" + actno +
-               ",actdesc=" + actdesc +
-               ",empno=" + empno +
-               ",firstnme=" + firstnme +
-               ",midinit=" + midinit +
-               ",lastname=" + lastname +
-               ",emptime=" + emptime +
-               ",stdate=" + stdate +
-               ",endate=" + endate +
-               ",type=" + type +
-               '}';
+                "projno=" + projno +
+                ",actno=" + actno +
+                ",actdesc=" + actdesc +
+                ",empno=" + empno +
+                ",firstnme=" + firstnme +
+                ",midinit=" + midinit +
+                ",lastname=" + lastname +
+                ",emptime=" + emptime +
+                ",stdate=" + stdate +
+                ",endate=" + endate +
+                ",type=" + type +
+                '}';
     }
 
     // -------------------------------------------------------------------------------------- projno

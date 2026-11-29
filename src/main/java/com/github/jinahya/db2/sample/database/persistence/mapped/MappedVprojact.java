@@ -160,9 +160,9 @@ public abstract class MappedVprojact {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "acstaff=" + acstaff +
-               ",acendate=" + acendate +
-               '}';
+                "acstaff=" + acstaff +
+                ",acendate=" + acendate +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------- acstaff

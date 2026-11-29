@@ -375,18 +375,18 @@ public abstract class MappedVastrde2 {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "dept1nam=" + dept1nam +
-               ",emp1no=" + emp1no +
-               ",emp1fn=" + emp1fn +
-               ",emp1mi=" + emp1mi +
-               ",emp1ln=" + emp1ln +
-               ",type2=" + type2 +
-               ",dept2no=" + dept2no +
-               ",dept2nam=" + dept2nam +
-               ",emp2fn=" + emp2fn +
-               ",emp2mi=" + emp2mi +
-               ",emp2ln=" + emp2ln +
-               '}';
+                "dept1nam=" + dept1nam +
+                ",emp1no=" + emp1no +
+                ",emp1fn=" + emp1fn +
+                ",emp1mi=" + emp1mi +
+                ",emp1ln=" + emp1ln +
+                ",type2=" + type2 +
+                ",dept2no=" + dept2no +
+                ",dept2nam=" + dept2nam +
+                ",emp2fn=" + emp2fn +
+                ",emp2mi=" + emp2mi +
+                ",emp2ln=" + emp2ln +
+                '}';
     }
 
     // ------------------------------------------------------------------------------------ dept1nam

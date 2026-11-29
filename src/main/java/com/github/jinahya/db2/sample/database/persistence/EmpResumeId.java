@@ -83,11 +83,11 @@ public class EmpResumeId {
      *                     attribute; {@code null} for none.
      * @param resumeFormat a value for the {@value #ATTRIBUTE_NAME_RESUME_FORMAT} attribute.
      * @return a new instance with the employee number of {@code employee} and
-     *         {@code resumeFormat}.
+     * {@code resumeFormat}.
      */
     public static EmpResumeId from(final MappedEmployee employee, final String resumeFormat) {
         return of(Optional.ofNullable(employee).map(MappedEmployee::getEmpno).orElse(null),
-                  resumeFormat);
+                resumeFormat);
     }
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
@@ -104,9 +104,9 @@ public class EmpResumeId {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",resumeFormat=" + resumeFormat +
-               '}';
+                "empno=" + empno +
+                ",resumeFormat=" + resumeFormat +
+                '}';
     }
 
     /**
@@ -115,7 +115,7 @@ public class EmpResumeId {
      * @param obj {@inheritDoc}
      * @return {@inheritDoc}
      * @implSpec Equality is by {@value #ATTRIBUTE_NAME_EMPNO} and
-     *         {@value #ATTRIBUTE_NAME_RESUME_FORMAT}.
+     * {@value #ATTRIBUTE_NAME_RESUME_FORMAT}.
      */
     @Override
     public final boolean equals(final Object obj) {
@@ -123,7 +123,7 @@ public class EmpResumeId {
             return false;
         }
         return Objects.equals(getEmpno(), that.getEmpno())
-               && Objects.equals(getResumeFormat(), that.getResumeFormat());
+                && Objects.equals(getResumeFormat(), that.getResumeFormat());
     }
 
     /**
@@ -131,7 +131,7 @@ public class EmpResumeId {
      *
      * @return {@inheritDoc}
      * @implSpec The hash is over {@value #ATTRIBUTE_NAME_EMPNO} and
-     *         {@value #ATTRIBUTE_NAME_RESUME_FORMAT}, consistent with {@link #equals(Object)}.
+     * {@value #ATTRIBUTE_NAME_RESUME_FORMAT}, consistent with {@link #equals(Object)}.
      */
     @Override
     public final int hashCode() {

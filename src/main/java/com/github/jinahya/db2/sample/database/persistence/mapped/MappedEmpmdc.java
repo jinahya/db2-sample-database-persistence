@@ -96,8 +96,8 @@ public abstract class MappedEmpmdc {
      */
     public static final String SELECT_LIST =
             COLUMN_NAME_EMPNO + ", "
-            + COLUMN_NAME_DEPT + ", "
-            + COLUMN_NAME_DIV;
+                    + COLUMN_NAME_DEPT + ", "
+                    + COLUMN_NAME_DIV;
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 
@@ -130,10 +130,10 @@ public abstract class MappedEmpmdc {
     @Override
     public String toString() {
         return super.toString() + '{' +
-               "empno=" + empno +
-               ",dept=" + dept +
-               ",div=" + div +
-               '}';
+                "empno=" + empno +
+                ",dept=" + dept +
+                ",div=" + div +
+                '}';
     }
 
     // --------------------------------------------------------------------------------------- empno
